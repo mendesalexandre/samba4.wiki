@@ -1,8 +1,9 @@
-#Instalando o Samba4 No CentOS 7 com bind9 
-yum update -y
-#Instalando o repositório epel
 
+# # Instalando o repositório epel
 yum install epel-release -y
+
+Atualizando a lista de pacotes
+yum update -y
 
 #Vamos começar desabilitando o SELINUX, firewalld e o iptables.
 
