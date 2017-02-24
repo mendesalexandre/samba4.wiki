@@ -1,11 +1,12 @@
 
-# # Instalando o repositório epel
-yum install epel-release -y
+bq. bq. **Instalando o repositório epel** </br>
+bq. bq. yum install epel-release -y  </br>
+</br>
+*Atualizando a lista de pacotes  </br>
+yum update -y  </br>
+ </br>
 
-Atualizando a lista de pacotes
-yum update -y
-
-#Vamos começar desabilitando o SELINUX, firewalld e o iptables.
+**Vamos começar desabilitando o SELINUX, firewalld e o iptables.
 
 #Desativando SELINUX e Firewall.
 #Abra o arquivo /etc/sysconfig/selinux e altere de
